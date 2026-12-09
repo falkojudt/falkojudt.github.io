@@ -6,7 +6,15 @@ author_profile: true
 ---
 
 
-<p style="margin-bottom: 1em;">31. <strong>Judt, F.,</strong> and R. Rios-Berrios: Sensitivity of Tropical Wave Structure to Resolution and Convection Treatment in a Global Non-Hydrostatic Model. <em>J. Meteor. Soc. Japan, in press,</em>  <a href="https://www.jstage.jst.go.jp/article/jmsj/advpub/0/advpub_2025-036/_article/-char/en">https://doi.org/10.2151/jmsj.2025-036</a>. <a href="https://falkojudt.github.io/files/2025-036_HPC_JUDT.pdf">[pdf]</a></p>
+<p style="margin-bottom: 1em;">35. Schwartz, C. S., <strong>F. Judt,</strong> W. C. Skamarock, M. G. Duda, R. Johnson, and R. A. Sobash, 2026: Novel real-time global kilometer-scale weather model forecasts. <em>Bull. Amer. Meteor. Soc., in press,</em> <a href="https://doi.org/10.1175/BAMS-D-25-0332.1">https://doi.org/10.1175/BAMS-D-25-0332.1</a>.</p>
+
+<p style="margin-bottom: 1em;">34. Lawton, Q. A., R. Rios-Berrios, <strong>F. Judt,</strong> L. Magnusson, and M. Köhler, 2026: On the Representation of Convectively Coupled Kelvin Waves in Operational Forecast Models: An Object-Tracking Perspective. <em>Wea. Forecasting,</em> <strong>41,</strong> 1073–1090, <a href="https://doi.org/10.1175/WAF-D-25-0182.1">https://doi.org/10.1175/WAF-D-25-0182.1</a>.</p>
+
+<p style="margin-bottom: 1em;">33. Ying, T., D. M. Leung, <strong>F. Judt,</strong> J. F. Kok, L. Fairbanks, and A. Evan, 2026: Resolving Convection Doubles Sahel’s Contribution to Global Dust Emission During the Monsoon Season. <em>Geophys. Res. Lett.,</em> <strong>53,</strong> e2025GL119842, <a href="https://doi.org/10.1029/2025GL119842">https://doi.org/10.1029/2025GL119842</a>.</p>
+
+<p style="margin-bottom: 1em;">32. <strong>Judt, F.,</strong> 2025: Die intrinsische Vorhersagbarkeit der Atmosphäre. <em>Promet,</em> <strong>108,</strong> 14–22, <a href="https://doi.org/10.5676/DWD_pub/promet_108">https://doi.org/10.5676/DWD_pub/promet_108</a>.</p>
+
+<p style="margin-bottom: 1em;">31. <strong>Judt, F.,</strong> and R. Rios-Berrios, 2025: Sensitivity of Tropical Wave Structure to Resolution and Convection Treatment in a Global Non-Hydrostatic Model. <em>J. Meteor. Soc. Japan,</em> <strong>103,</strong> 707–726, <a href="https://doi.org/10.2151/jmsj.2025-036">https://doi.org/10.2151/jmsj.2025-036</a>. <a href="https://falkojudt.github.io/files/2025-036_HPC_JUDT.pdf">[pdf]</a></p>
 
 <p style="margin-bottom: 1em;">30. <strong>Judt, F.,</strong> R. Rios-Berrios, and G. H. Bryan, 2025: Reply to “Comment on ’Marathon vs. Sprint: Two Modes of Tropical Cyclone Rapid Intensification in a Global Convection-Permitting Simulation.’“ <em>Mon. Wea. Rev.,</em> <strong>153,</strong> 369–370, <a href="https://journals.ametsoc.org/view/journals/mwre/153/2/MWR-D-24-0107.1.xml">https://doi.org/10.1175/MWR-D-24-0107.1</a>. <a href="https://falkojudt.github.io/files/mwre-MWR-D-24-0107.1.pdf">[pdf]</a></p>
 
