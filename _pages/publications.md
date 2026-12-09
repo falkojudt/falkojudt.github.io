@@ -6,13 +6,15 @@ author_profile: true
 ---
 
 
+<p style="margin-bottom: 1em;">36. <strong>Judt, F.,</strong> and J. D. Duda, 2026: Beyond Traditional Measures: Object-Based Insights into Atmospheric Predictability. <em>J. Atmos. Sci.,</em> <strong>83,</strong> 2075–2089, <a href="https://doi.org/10.1175/JAS-D-25-0193.1">https://doi.org/10.1175/JAS-D-25-0193.1</a>. <a href="https://falkojudt.github.io/files/atsc-JAS-D-25-0193.1.pdf">[pdf]</a></p>
+
 <p style="margin-bottom: 1em;">35. Schwartz, C. S., <strong>F. Judt,</strong> W. C. Skamarock, M. G. Duda, R. Johnson, and R. A. Sobash, 2026: Novel real-time global kilometer-scale weather model forecasts. <em>Bull. Amer. Meteor. Soc., in press,</em> <a href="https://doi.org/10.1175/BAMS-D-25-0332.1">https://doi.org/10.1175/BAMS-D-25-0332.1</a>.</p>
 
-<p style="margin-bottom: 1em;">34. Lawton, Q. A., R. Rios-Berrios, <strong>F. Judt,</strong> L. Magnusson, and M. Köhler, 2026: On the Representation of Convectively Coupled Kelvin Waves in Operational Forecast Models: An Object-Tracking Perspective. <em>Wea. Forecasting,</em> <strong>41,</strong> 1073–1090, <a href="https://doi.org/10.1175/WAF-D-25-0182.1">https://doi.org/10.1175/WAF-D-25-0182.1</a>.</p>
+<p style="margin-bottom: 1em;">34. Lawton, Q. A., R. Rios-Berrios, <strong>F. Judt,</strong> L. Magnusson, and M. Köhler, 2026: On the Representation of Convectively Coupled Kelvin Waves in Operational Forecast Models: An Object-Tracking Perspective. <em>Wea. Forecasting,</em> <strong>41,</strong> 1073–1090, <a href="https://doi.org/10.1175/WAF-D-25-0182.1">https://doi.org/10.1175/WAF-D-25-0182.1</a>. <a href="https://falkojudt.github.io/files/wefo-WAF-D-25-0182.1.pdf">[pdf]</a></p>
 
-<p style="margin-bottom: 1em;">33. Ying, T., D. M. Leung, <strong>F. Judt,</strong> J. F. Kok, L. Fairbanks, and A. Evan, 2026: Resolving Convection Doubles Sahel’s Contribution to Global Dust Emission During the Monsoon Season. <em>Geophys. Res. Lett.,</em> <strong>53,</strong> e2025GL119842, <a href="https://doi.org/10.1029/2025GL119842">https://doi.org/10.1029/2025GL119842</a>.</p>
+<p style="margin-bottom: 1em;">33. Ying, T., D. M. Leung, <strong>F. Judt,</strong> J. F. Kok, L. Fairbanks, and A. Evan, 2026: Resolving Convection Doubles Sahel’s Contribution to Global Dust Emission During the Monsoon Season. <em>Geophys. Res. Lett.,</em> <strong>53,</strong> e2025GL119842, <a href="https://doi.org/10.1029/2025GL119842">https://doi.org/10.1029/2025GL119842</a>. <a href="https://falkojudt.github.io/files/grl-2025GL119842.pdf">[pdf]</a></p>
 
-<p style="margin-bottom: 1em;">32. <strong>Judt, F.,</strong> 2025: Die intrinsische Vorhersagbarkeit der Atmosphäre. <em>Promet,</em> <strong>108,</strong> 14–22, <a href="https://doi.org/10.5676/DWD_pub/promet_108">https://doi.org/10.5676/DWD_pub/promet_108</a>.</p>
+<p style="margin-bottom: 1em;">32. <strong>Judt, F.,</strong> 2025: Die intrinsische Vorhersagbarkeit der Atmosphäre. <em>Promet,</em> <strong>108,</strong> 14–22, <a href="https://doi.org/10.5676/DWD_pub/promet_108_02">https://doi.org/10.5676/DWD_pub/promet_108_02</a>. <a href="https://falkojudt.github.io/files/promet_108_02_Judt.pdf">[pdf]</a></p>
 
 <p style="margin-bottom: 1em;">31. <strong>Judt, F.,</strong> and R. Rios-Berrios, 2025: Sensitivity of Tropical Wave Structure to Resolution and Convection Treatment in a Global Non-Hydrostatic Model. <em>J. Meteor. Soc. Japan,</em> <strong>103,</strong> 707–726, <a href="https://doi.org/10.2151/jmsj.2025-036">https://doi.org/10.2151/jmsj.2025-036</a>. <a href="https://falkojudt.github.io/files/2025-036_HPC_JUDT.pdf">[pdf]</a></p>
 
