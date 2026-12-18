@@ -37,9 +37,9 @@ redirect_from:
   <li><strong>2015: Postdoc</strong><br> Ocean Science Department at the University of Miami, Miami, FL</li>
 </ul>
  -->
-<iframe src="/files/CV_FalkoJudt_2026-09-09.pdf" width="100%" height="800" frameborder="no" border="0" marginwidth="0" marginheight="0"></iframe>
+You can download a PDF copy of my CV [here](/files/CV_FalkoJudt_2026-12-18.pdf) (last update: 2026-12-18).
 
-You can download a PDF copy of my CV [here](/files/CV_FalkoJudt_2026-09-09.pdf) (last update: 2026-09-09).
+<iframe src="/files/CV_FalkoJudt_2026-12-18.pdf" title="Curriculum Vitae of Falko Judt" width="100%" height="1000" style="border: none;"></iframe>
 
 <!-- <h2>Download full CV here</h2>
 <div class="cv-download" style="padding-top: 30px;">
