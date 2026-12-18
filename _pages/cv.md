@@ -39,7 +39,7 @@ redirect_from:
  -->
 You can download a PDF copy of my CV [here](/files/CV_FalkoJudt_2026-12-18.pdf) (last update: 2026-12-18).
 
-<iframe src="/files/CV_FalkoJudt_2026-12-18.pdf" title="Curriculum Vitae of Falko Judt" width="100%" height="1000" style="border: none;"></iframe>
+<iframe src="/files/CV_FalkoJudt_2026-12-18.pdf" aria-label="Curriculum Vitae of Falko Judt" width="100%" height="1000" style="border: none;"></iframe>
 
 <!-- <h2>Download full CV here</h2>
 <div class="cv-download" style="padding-top: 30px;">
